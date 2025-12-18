@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Web Testing Project Suite">
+    <test name="All Automation Tests">
+        <classes>
+            <class name="com.qa.testcases.TC1_LoginTest"/>
+            <class name="com.qa.testcases.TC2_SortingTest"/>
+            <class name="com.qa.testcases.TC3_CartTest"/>
+            <class name="com.qa.testcases.TC4_SearchTest"/>
+            <class name="com.qa.testcases.TC5_WishlistTest"/>
+            <class name="com.qa.testcases.TC6_CheckoutTest"/>
+            <class name="com.qa.testcases.TC7_FormValidationTest"/>
+            <class name="com.qa.testcases.TC8_BoundaryTest"/>
+            <class name="com.qa.testcases.TC9_NavigationTest"/>
+            <class name="com.qa.testcases.TC10_SessionTest"/>
+        </classes>
+    </test>
+</suite>
